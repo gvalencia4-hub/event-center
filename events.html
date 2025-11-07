@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Events & Schedule • Starlight Event Center</title>
+    <link rel="icon" href="images/logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo.png" alt="Starlight Event Center logo" />
+          <span>Starlight Event Center</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="events.html" class="active">Events</a>
+          <a href="index.html#contact">Booking</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1>Upcoming Events</h1>
+        <div class="cards">
+          <article class="card">
+            <h2>Summer Lights Festival</h2>
+            <p>Outdoor stage • Food trucks • Art market</p>
+            <a class="btn btn-outline" href="#">Details</a>
+          </article>
+          <article class="card">
+            <h2>Tech Innovators Conference</h2>
+            <p>Keynotes • Workshops • Startup Expo</p>
+            <a class="btn btn-outline" href="#">Details</a>
+          </article>
+          <article class="card">
+            <h2>Crystal Ballroom Weddings</h2>
+            <p>All-inclusive packages with décor & catering</p>
+            <a class="btn btn-outline" href="#">Details</a>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="schedule">
+        <h2 id="schedule">Weekly Schedule</h2>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">
+              Event schedule with time and hall
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Event</th>
+                <th scope="col">Time</th>
+                <th scope="col">Hall</th>
+                <th scope="col">Tickets</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mon</td>
+                <td>Local Theatre Showcase</td>
+                <td>6:00 PM</td>
+                <td>Blue Hall</td>
+                <td>$18</td>
+              </tr>
+              <tr>
+                <td>Wed</td>
+                <td>Startup Pitch Night</td>
+                <td>7:30 PM</td>
+                <td>Green Hall</td>
+                <td>$12</td>
+              </tr>
+              <tr>
+                <td>Sat</td>
+                <td>Indie Rock Live</td>
+                <td>8:00 PM</td>
+                <td>Main Stage</td>
+                <td>$28</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Starlight Event Center</p>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

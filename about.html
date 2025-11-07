@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Us • Starlight Event Center</title>
+    <link rel="icon" href="images/logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo.png" alt="Starlight Event Center logo" />
+          <span>Starlight Event Center</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html" class="active">About</a>
+          <a href="events.html">Events</a>
+          <a href="index.html#contact">Booking</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1>About Starlight Event Center</h1>
+        <p>
+          For over a decade, Starlight has been the heart of celebrations and
+          conferences in our city. From weddings to music festivals, our mission
+          is to make every event shine.
+        </p>
+      </section>
+
+      <section>
+        <h2>Our Team</h2>
+        <p>
+          Our experienced coordinators, technicians, and designers ensure every
+          event is a success. We combine professionalism with creativity to
+          deliver extraordinary experiences.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Starlight Event Center</p>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
